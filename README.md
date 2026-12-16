@@ -1,5 +1,8 @@
 # Induced Dependence Framework
 
+**Autor:** Andrés Germán García  
+**Cita bibliográfica:** Germán García, A.
+
 Operational scientific framework for studying observational deformation under informative filtering through clone-control analysis, induced dependence, probabilistic drift, and observational stability across ecological, AI, and controlled experimental systems.
 
 ---
